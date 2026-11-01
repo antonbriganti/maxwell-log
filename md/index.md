@@ -30,3 +30,7 @@ title: Table of Contents
 0. [Session 2 & 3 - Revenge's Folly](entry/mission-04/session-02-03)
 0. [Post Mission Report](entry/mission-04/post-mission-report)
 0. [Interlude - Post Mission Downtime](entry/mission-04/interlude)
+
+
+#### Mission 5 - Rumble at the Chateau 
+0. [Session 01 - An Old Friend Returns](entry/mission-05/session-01)
