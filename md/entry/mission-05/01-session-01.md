@@ -1,6 +1,6 @@
 ---
 layout: entry
-title: Session 01 - An Old Friend Returns
+title: Session 1 - An Old Friend Returns
 ---
 
 <div class="header-row">

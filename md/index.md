@@ -33,4 +33,4 @@ title: Table of Contents
 
 
 #### Mission 5 - Rumble at the Chateau 
-0. [Session 01 - An Old Friend Returns](entry/mission-05/session-01)
+0. [Session 1 - An Old Friend Returns](entry/mission-05/session-01)
