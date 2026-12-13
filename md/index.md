@@ -34,3 +34,5 @@ title: Table of Contents
 
 #### Mission 5 - Rumble at the Chateau 
 0. [Session 1 - An Old Friend Returns](entry/mission-05/session-01)
+0. [Session 2 & 3 - Mercury Rising](entry/mission-05/session-02-03)
+0. [Interlude - Eulogy for a Friend](entry/mission-05/03-interlude-01)
